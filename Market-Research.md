@@ -1,9 +1,9 @@
 # Competition Analysis
-To better identify the market niche our product should be targeted for we are conducting a competition analysis. For now, we consider our product a manipulation platform and vision system for visually inspecting Petri plates. 
+To identify our market niche, we're performing a competitive analysis. Currently, we view our product as a system for manipulating and visually examining Petri plates.
 
 
 ## Identification of Competitors
-The companies are listed in the following with a similar business case.
+The following companies have been found to have a similar product idea or business case
 
 ### [PetriJet](https://tu-dresden.de/ing/maschinenwesen/int/forschung/bioverfahrenstechnik/bt_projekte/petrijet?set_language=en)
 This is the competitor with the product with the highest similarity in the business case. Their Platform transports petri dishes from one stack to an imaging location and from the imaging location to the second stack. The system was first developed and [published](https://www.sciencedirect.com/science/article/pii/S247263032201487X) by the University of Dresden.
