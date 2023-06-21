@@ -51,6 +51,8 @@ This company from Israel provides smart add-ons for the automation system that T
 * Place: Located in Israel, they have harder access to the Swiss market.
 * Promotion: They advertise their product over the company website. 
 
+In the following, we tried to quantify some of the characteristics of our product and the products of the competitors
+
 |   	| We 	|PetriJet   	| Scirobotics  	|
 |---	|---	|---	|---	|
 |  Ease of Use	|   ?	| ?  	|   ?	|
