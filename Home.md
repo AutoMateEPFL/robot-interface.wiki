@@ -4,6 +4,7 @@
 
 # Welcome to the wiki of AutoMate!
 
+Here you can find all the practical information for the AutoMate platform.
 
 
 
