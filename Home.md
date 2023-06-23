@@ -2,9 +2,13 @@
 
 # Welcome to the wiki of AutoMate!
 
+# Software engineering 
 
 # Mechanical Design
 coming soon !
+
+# Motion controller
+
 
 # [Market Research](https://github.com/AutoMateEPFL/robot-interface/wiki/Market-Research)
 
