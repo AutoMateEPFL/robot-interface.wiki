@@ -42,11 +42,6 @@ _Purpose:_ The Raspberry Pi was meant to be the main computer to control the Bla
 _Communication:_ The Raspberry Pi is connected to the internet over Lan. Then you can SSH into the Raspberry Pi to launch any commands.
 
 
-
-
-
-The motion control of the robot is done with a grbl
-
 ## Power supply
 
 All the components are powered by one 24 V Power supply. As the dynamical requires 12 volts and the Arduino requires 5V, buck-converters put in the serial are used to provide the required voltages. This wiring can be seen in the figure below.
