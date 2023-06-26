@@ -23,7 +23,7 @@ The electrical components are either fixed to the frame or are freely movable, l
 # Electrical Design
 There are three main electrical components to the electrical design. These components are listed in the following and how communication to each component is done. 
 
-**X32 BlackBox motion controller**
+[**X32 BlackBox motion controller**](https://openbuildspartstore.com/BlackBox-Motion-Control-System-X32)
 
 _Purpose:_ It controls the motion of the stepper motors and, therefore the positioning of the end effector
 
@@ -35,7 +35,7 @@ _Purpose:_ This board supplies the dynamixels with power and enables a serial co
 
 _Communication:_ Serial connection using the dynamixel SDK as an interface
 
-**Arduino**
+[**Raspberry Pi**](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/)
 
 _Purpose:_ The Raspberry Pi was meant to be the main computer to control the BlackBox and the dynamixels. However, it was easier to replace the RaspberryPi Pi with a laptop for development purposes.
 
