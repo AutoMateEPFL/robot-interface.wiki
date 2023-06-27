@@ -8,17 +8,19 @@ For this project, software engineering principles have been employed. All the me
 
 # Testing
 
+
+
 ## Test Framework
 
 For testing the code, the framework pytest is used. To run the tests the following code has to be run:
 
-```
+```bash
 poetry run python -m pytest
 ```
 
 To create a coverage report, i.e how much of the code was actually tested with the test functions, the package coverage.py is used. With the following command the code is tested an a coverage report is created.
 
-```
+```bash
 poetry run python -m pytest
 ```
 
@@ -44,9 +46,25 @@ We leverage the pyserial-asyncio package for the GRBL interface, which enables a
 ## Dynamixel Interface
 For the Dynamixel interface, we've used the already implemented dynamixel-sdk. Consequently, the pyserial-asyncio module could only be utilized with a complete rewrite of the dynamixel-sdk. To navigate this, we've encapsulated all dynamixel-sdk functions within a `loop.run_in_executor` - an effective method to run blocking code on a separate thread.
 
-# Continous Development
+# CI/CD
+
+Continuous Development (also known as Continuous Integration and Development or CI/CD) is a modern software development practice where developers integrate their changes back to the main branch as often as possible, typically multiple times a day.
+
+The primary goals of Continuous Development are to catch issues early, reduce integration problems, and enable rapid delivery of software features. The process typically involves building the code, running unit and integration tests, and deploying the software to a staging or production environment automatically or with minimal manual intervention. The following tools have been used for CI.
+
+## [CircleCI](https://circleci.com/)
+The purpose of CircleCI is to run the CI/CD pipeline whenever new code is pushed to the repository. 
+
+If the code is pushed to a development branch, the tests are run, and a test report is created. If the code is pushed to the main branch also, a docker image is created and pushed to the GitHub docker registry for deployment.   
 
 
-The continuous integration pipeline is run on CircleCI
+## [Code Climate](https://codeclimate.com/)
+Code climate is used to check for any code smells. Code smells indicate potential issues in the source code that may not be bugs but hint at deeper problems in the system. They usually signify that the code might need refactoring and optimization to improve readability, maintainability, and extensibility.
+
+The second purpose of Code Climate is to digest the test reports and create a test coverage badge for the GitHub page.
+
+[![Test Coverage](https://api.codeclimate.com/v1/badges/755d3fbdd32b369d58ae/test_coverage)](https://codeclimate.com/github/AutoMateEPFL/robot-interface/test_coverage)
+
+
 
 
