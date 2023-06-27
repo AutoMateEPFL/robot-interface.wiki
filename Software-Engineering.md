@@ -2,26 +2,64 @@ For this project, software engineering principles have been employed. All the me
 
 # Git
 
+Git is an essential tool in our development workflow. We adopt the following best practices to ensure a clean, organized history and avoid conflicts.
+
 ## Branches
+
+Our repository should always be in a release-ready state, so we follow a branching model.
+
+1. **Master/Main Branch**: The main branch represents the official project history. All commits on the main branch in its default state are always deployable.
+
+2. **Development Branches**: To avoid any untested or unstable updates being committed to the main branch, all development work should be done on individual branches. These branches can be specific to a feature, issue, or hotfix. For example, a new feature should have its own branch off the main branch. Once the feature is complete, it can be merged back into the main branch.
+
+3. **Branch Naming Convention**: Please follow a consistent branch naming convention to help keep track of different branches. The naming could be something like `<type>/<short-description>`, for example, `feature/user-login`.
+
+4. **Pull Requests (PR)**: Changes made on development branches should be merged into the main branch through a pull request. A pull request allows other team members to review the changes and provide feedback before the merge. Only after the changes have passed all tests they should be merged into the main branch.
 
 ## Commit Messages
 
+Clear and concise commit messages are crucial to maintaining a clean and understandable history. Each commit should be a self-contained change with a descriptive message. 
+
+Here are some best practices:
+
+1. The first line should be a short summary of the changes (50 characters or less), followed by a blank line and then a more detailed explanation if necessary.
+2. Use the present tense ("Add feature" not "Added feature").
+3. Use the imperative mood ("Move the cursor to..." not "Moves cursor to...").
+4. Reference issues or pull requests liberally after the first line.
+
 # Testing
 
+To ensure the high quality of our codebase, we adhere to a test-driven development (TDD) model. This means that before implementing any new feature or making any changes, developers should write tests to define the desired behavior of the function or application.
+
+Here's how it works:
+
+1. **Write a test**: For any new feature or function, begin by writing a test that specifies and validates what the code must do.
+
+2. **Run all tests**: After writing the test, run all tests to ensure the new test fails. This confirms that the new code still needs to be created and that the test isn't mistakenly passing.
+
+3. **Write the code**: Write the minimal code required to pass the test. The code might not be perfect, but it should pass the test.
+
+4. **Run tests again**: After the code is written, run the tests again. If they pass, the code works as expected.
+
+5. **Refactor code**: Review your code and consider if it can be improved. Please ensure that changes made during refactoring do not cause the test to fail. 
+
+Repeat this cycle for every new feature or update. Tests should be performed frequently and thorough feedback should be given with each pull request before the code is merged into the main branch. This TDD approach ensures that we maintain a high-quality, stable codebase that can be safely and confidently developed further.
 
 
-## Test Framework
 
-For testing the code, the framework pytest is used. To run the tests the following code has to be run:
+
+# Testing Framework
+
+We utilize the pytest framework for code testing. To execute these tests, you'll need to run the following command:
 
 ```bash
 poetry run python -m pytest
 ```
 
-To create a coverage report, i.e how much of the code was actually tested with the test functions, the package coverage.py is used. With the following command the code is tested an a coverage report is created.
+To generate a coverage report, which determines the extent of our code scrutinized by our tests, we make use of the coverage.py package. The following command is required for running the tests and subsequently creating a coverage report:
 
 ```bash
-poetry run python -m pytest
+poetry run pytest --cov
 ```
 
 
